@@ -1,0 +1,15 @@
+Preview of raw data:
+   order_id  customer_id             order_ts  amount      status
+0         1         1001  2026-03-23 08:10:00    55.9   delivered
+1         2         1002  2026-03-23 08:15:00    32.5   delivered
+2         3         1003  2026-03-23 08:20:00    78.0   cancelled
+3         4         1001  2026-03-23 08:25:00    21.3   delivered
+4         5         1004  2026-03-23 08:40:00    90.0  processing
+
+Table 'raw_orders' created successfully.
+
+Aggregated result by status:
+       status  total_orders  total_amount
+0   delivered             6        314.59
+1   cancelled             2        138.40
+2  processing             2        105.00
